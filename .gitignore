@@ -1,0 +1,11 @@
+# The data has real employee names, so it is never uploaded
+salary.csv
+salary.zip
+*.csv
+data/
+
+# Jupyter and Python junk
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
